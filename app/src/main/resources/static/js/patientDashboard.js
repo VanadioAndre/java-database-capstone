@@ -49,7 +49,10 @@ document.getElementById("filterSpecialty").addEventListener("change", filterDoct
 
 
 
+let filterRequestId = 0;
+
 function filterDoctorsOnChange() {
+  const requestId = ++filterRequestId;
   const searchBar = document.getElementById("searchBar").value.trim();
   const filterTime = document.getElementById("filterTime").value;
   const filterSpecialty = document.getElementById("filterSpecialty").value;
@@ -61,6 +64,7 @@ function filterDoctorsOnChange() {
 
   filterDoctors(name, time, specialty)
     .then(response => {
+      if (requestId !== filterRequestId) return;
       const doctors = response.doctors;
       const contentDiv = document.getElementById("content");
       contentDiv.innerHTML = "";

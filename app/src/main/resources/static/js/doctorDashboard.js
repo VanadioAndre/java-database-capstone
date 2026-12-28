@@ -39,9 +39,15 @@ function messageRow(text) {
   tableBody.innerHTML = `<tr><td colspan="6" class="noPatientRecord">${text}</td></tr>`;
 }
 
+let loadRequestId = 0;
+
 async function loadAppointments() {
+  const requestId = ++loadRequestId;
   try {
     const data = await getAllAppointments(selectedDate, encodeURIComponent(patientName), token);
+    if (requestId !== loadRequestId) {
+      return;
+    }
     const appointments = (data && data.appointments) || [];
     tableBody.innerHTML = "";
 

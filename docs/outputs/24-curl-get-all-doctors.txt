@@ -1,0 +1,76 @@
+$ curl -s http://localhost:8080/doctor
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Emily Adams",
+      "specialty": "Cardiologist",
+      "email": "dr.adams@example.com",
+      "phone": "5551012020",
+      "availableTimes": [
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
+        "14:00-15:00"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dr. Mark Johnson",
+      "specialty": "Neurologist",
+      "email": "dr.johnson@example.com",
+      "phone": "5552023030",
+      "availableTimes": [
+        "10:00-11:00",
+        "11:00-12:00",
+        "14:00-15:00"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Dr. Sarah Lee",
+      "specialty": "Orthopedist",
+      "email": "dr.lee@example.com",
+      "phone": "5553034040",
+      "availableTimes": [
+        "09:00-10:00",
+        "11:00-12:00",
+        "15:00-16:00"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Dr. Tom Wilson",
+      "specialty": "Pediatrician",
+      "email": "dr.wilson@example.com",
+      "phone": "5554045050",
+      "availableTimes": [
+        "08:00-09:00",
+        "13:00-14:00",
+        "16:00-17:00"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Dr. Alice Brown",
+      "specialty": "Dermatologist",
+      "email": "dr.brown@example.com",
+      "phone": "5555056060",
+      "availableTimes": [
+        "09:00-10:00",
+        "12:00-13:00"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Dr. Grace Mendes",
+      "specialty": "cardiologist",
+      "email": "dr.mendes@example.com",
+      "phone": "5557078080",
+      "availableTimes": [
+        "09:00-10:00",
+        "11:00-12:00"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+$ curl -s -X POST http://localhost:8080/patient/login -H "Content-Type: application/json" -d '{"email":"john.smith@example.com","password":"johnPass@123"}'
+{
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLnNtaXRoQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk4NDc2MDMxLCJleHAiOjE3OTkwODA4MzF9.2lqvLpqNcD_xJHDM1TUN4h3gBRyV_DUutmw8kI5dOJY"
+}
+
+$ TOKEN=<token from the login response>
+
+$ curl -s http://localhost:8080/patient/$TOKEN
+{
+  "patient": {
+    "id": 1,
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "8881112222",
+    "address": "123 Maple St, Springfield"
+  }
+}
+
+$ curl -s http://localhost:8080/patient/1/patient/$TOKEN
+{
+  "appointments": [
+    {
+      "id": 1,
+      "doctorId": 1,
+      "doctorName": "Dr. Emily Adams",
+      "patientId": 1,
+      "patientName": "John Smith",
+      "patientEmail": "john.smith@example.com",
+      "patientPhone": "8881112222",
+      "patientAddress": "123 Maple St, Springfield",
+      "appointmentTime": "2026-11-03T09:00:00",
+      "status": 1,
+      "appointmentDate": "2026-11-03",
+      "appointmentTimeOnly": "09:00:00",
+      "endTime": "2026-11-03T10:00:00"
+    },
+    {
+      "id": 10,
+      "doctorId": 3,
+      "doctorName": "Dr. Sarah Lee",
+      "patientId": 1,
+      "patientName": "John Smith",
+      "patientEmail": "john.smith@example.com",
+      "patientPhone": "8881112222",
+      "patientAddress": "123 Maple St, Springfield",
+      "appointmentTime": "2026-12-15T09:00:00",
+      "status": 1,
+      "appointmentDate": "2026-12-15",
+      "appointmentTimeOnly": "09:00:00",
+      "endTime": "2026-12-15T10:00:00"
+    },
+    {
+      "id": 13,
+      "doctorId": 1,
+      "doctorName": "Dr. Emily Adams",
+      "patientId": 1,
+      "patientName": "John Smith",
+      "patientEmail": "john.smith@example.com",
+      "patientPhone": "8881112222",
+      "patientAddress": "123 Maple St, Springfield",
+      "appointmentTime": "2027-01-15T09:00:00",
+      "status": 0,
+      "appointmentDate": "2027-01-15",
+      "appointmentTimeOnly": "09:00:00",
+      "endTime": "2027-01-15T10:00:00"
+    },
+    {
+      "id": 22,
+      "doctorId": 5,
+      "doctorName": "Dr. Alice Brown",
+      "patientId": 1,
+      "patientName": "John Smith",
+      "patientEmail": "john.smith@example.com",
+      "patientPhone": "8881112222",
+      "patientAddress": "123 Maple St, Springfield",
+      "appointmentTime": "2027-01-19T12:00:00",
+      "status": 0,
+      "appointmentDate": "2027-01-19",
+      "appointmentTimeOnly": "12:00:00",
+      "endTime": "2027-01-19T13:00:00"
+    }
+  ]
+}

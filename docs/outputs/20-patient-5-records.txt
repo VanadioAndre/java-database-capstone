@@ -1,0 +1,10 @@
+mysql> SELECT id, name, email, phone, address FROM patient LIMIT 5;
++----+---------------+------------------------+------------+----------------------------+
+| id | name          | email                  | phone      | address                    |
++----+---------------+------------------------+------------+----------------------------+
+|  1 | John Smith    | john.smith@example.com | 8881112222 | 123 Maple St, Springfield  |
+|  2 | Jane Doe      | jane.doe@example.com   | 8882223333 | 456 Oak Ave, Riverdale     |
+|  3 | Michael Brown | michael.b@example.com  | 8883334444 | 789 Pine Rd, Shelbyville   |
+|  4 | Emily Johnson | emily.j@example.com    | 8884445555 | 321 Birch Ln, Greendale    |
+|  5 | David Wilson  | david.w@example.com    | 8885556666 | 654 Cedar Blvd, Ogdenville |
++----+---------------+------------------------+------------+----------------------------+

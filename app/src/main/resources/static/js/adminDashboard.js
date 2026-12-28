@@ -23,13 +23,19 @@ async function loadDoctorCards() {
   }
 }
 
+let filterRequestId = 0;
+
 async function filterDoctorsOnChange() {
+  const requestId = ++filterRequestId;
   const name = document.getElementById("searchBar").value.trim() || null;
   const time = document.getElementById("filterTime").value || null;
   const specialty = document.getElementById("filterSpecialty").value || null;
 
   try {
     const { doctors } = await filterDoctors(name, time, specialty);
+    if (requestId !== filterRequestId) {
+      return;
+    }
     if (doctors.length > 0) {
       renderDoctorCards(doctors);
     } else {

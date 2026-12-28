@@ -1,0 +1,29 @@
+$ curl -s http://localhost:8080/doctor/filter/null/AM/cardiologist
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Emily Adams",
+      "specialty": "Cardiologist",
+      "email": "dr.adams@example.com",
+      "phone": "5551012020",
+      "availableTimes": [
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
+        "14:00-15:00"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Dr. Grace Mendes",
+      "specialty": "cardiologist",
+      "email": "dr.mendes@example.com",
+      "phone": "5557078080",
+      "availableTimes": [
+        "09:00-10:00",
+        "11:00-12:00"
+      ]
+    }
+  ]
+}

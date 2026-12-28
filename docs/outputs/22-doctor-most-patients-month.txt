@@ -1,0 +1,6 @@
+mysql> CALL GetDoctorWithMostPatientsByMonth(1, 2027);
++-----------+-----------------+---------------+
+| doctor_id | doctor_name     | patients_seen |
++-----------+-----------------+---------------+
+|         1 | Dr. Emily Adams |             5 |
++-----------+-----------------+---------------+
