@@ -380,3 +380,42 @@
   accent-color: #015c5db8; 
 }
 
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-actions .book-btn {
+  background-color: #015c5d;
+}
+
+.card-actions .book-btn:hover {
+  background-color: #003e3e;
+}
+
+.card-actions .delete-btn {
+  background-color: #A62B1F;
+}
+
+.card-actions .delete-btn:hover {
+  background-color: #7f1f16;
+}
+
+@media (max-width: 600px) {
+  #content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .searchBar,
+  .filter-select {
+    width: 100%;
+  }
+
+  .modal-content {
+    width: 92%;
+  }
+}
